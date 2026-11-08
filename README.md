@@ -92,7 +92,7 @@ In `rg-fzf | rg-fzf`, the second one starts only after you finish with the first
 | `Ctrl-E` | Open the selected match in `$EDITOR` at that line |
 | `Ctrl-F` | Switch between content search and filename mode |
 | `Alt-V` | Toggle invert match (show lines that don't match) |
-| `Alt-H` | Toggle searching hidden files inside directories (off by default). Files named directly, or in a piped list, are always searched. |
+| `Alt-I` | Toggle searching hidden files inside directories (off by default). Files named directly, or in a piped list, are always searched. |
 | `Alt-P` | Toggle PCRE2, for lookarounds and backreferences (off by default) |
 | `Alt-U` | Toggle one result per file: each file once, at its first match (off by default) |
 | `Tab` / `Shift-Tab` | Toggle selection of a line and move to the next / previous line |

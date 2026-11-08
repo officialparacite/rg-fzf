@@ -16,7 +16,7 @@ Keybindings:
   Ctrl-E      Open in $EDITOR at matching line
   Ctrl-F      Toggle content/filename mode
   Alt-V       Toggle invert match
-  Alt-H       Toggle hidden files (inside directories; listed files are always searched)
+  Alt-I       Toggle hidden files (inside directories; listed files are always searched)
   Alt-P       Toggle PCRE2 (lookarounds, backreferences)
   Alt-U       Toggle one result per file (its first match)
   Tab         Toggle selection and move to the next line
@@ -95,8 +95,8 @@ for p in "${PATHS[@]}"; do
     [[ -e $p ]] || die "no such file or directory: $p"
 done
 
-HEADER_CONTENT='C-f:filename | C-e:edit | M-v:invert | M-h:hidden | M-p:pcre2 | M-u:unique | C-o:lines | M-enter:json | M-/:keys'
-HEADER_FILENAME='C-f:content | C-e:edit | M-v:invert | M-h:hidden | M-p:pcre2 | M-u:unique | C-o:lines | M-enter:json | M-/:keys'
+HEADER_CONTENT='C-f:filename | C-e:edit | M-v:invert | M-i:hidden | M-p:pcre2 | M-u:unique | C-o:lines | M-enter:json | M-/:keys'
+HEADER_FILENAME='C-f:content | C-e:edit | M-v:invert | M-i:hidden | M-p:pcre2 | M-u:unique | C-o:lines | M-enter:json | M-/:keys'
 
 # Private directory for the helper scripts and state, removed on exit.
 # State files: content-q and file-q hold the saved query of each mode;
@@ -373,7 +373,7 @@ fzf \
   --bind "change:transform:'$ACTIONS' query-changed" \
   --bind "ctrl-f:transform:'$ACTIONS' switch-mode" \
   --bind "alt-v:transform:'$ACTIONS' toggle-invert" \
-  --bind "alt-h:transform:'$ACTIONS' toggle-hidden" \
+  --bind "alt-i:transform:'$ACTIONS' toggle-hidden" \
   --bind "alt-p:transform:'$ACTIONS' toggle-pcre2" \
   --bind "alt-u:transform:'$ACTIONS' toggle-unique" \
   --bind "tab:toggle+up" \
