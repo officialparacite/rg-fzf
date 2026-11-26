@@ -383,7 +383,7 @@ fzf \
   --bind "ctrl-p:toggle-preview" \
   --bind "ctrl-d:preview-half-page-down" \
   --bind "ctrl-u:preview-half-page-up" \
-  --bind "ctrl-e:execute(${EDITOR:-vim} {1} +{2})" \
+  --bind "ctrl-e:execute(${EDITOR:-vim} +{2} {1})" \
   --bind "alt-w:toggle-preview-wrap" \
   --bind "alt-n:transform:'$ACTIONS' toggle-numbers" \
   --bind "alt-/:execute:${EDITOR:-vim} $(printf '%q' "$KEYS_FILE")" \

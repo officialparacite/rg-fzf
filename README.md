@@ -138,7 +138,7 @@ Internally the fields are separated by an invisible NUL character (filenames can
 - Searching is always case-insensitive.
 - Filenames containing a newline show up split across two rows, and those rows won't preview or open correctly. Such names are very rare.
 - Bytes that aren't valid UTF-8 (e.g. in Latin-1 files) appear as `�` in the list and in `Ctrl-O` and JSON output. The preview and editor show the file as it is.
-- `Ctrl-E` runs `$EDITOR FILE +LINE`. That works for vim, nvim, nano, emacs and similar editors; editors that use a different syntax (e.g. VS Code's `--goto`) will open the file but not jump to the line.
+- `Ctrl-E` runs `$EDITOR +LINE FILE`. That works for vim, nvim, nano, emacs, Fresh and similar editors; editors that use a different syntax (e.g. VS Code's `--goto`) will open the file but not jump to the line.
 
 ## License
 
